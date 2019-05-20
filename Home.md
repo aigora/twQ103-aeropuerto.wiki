@@ -7,11 +7,14 @@
 
 ### _En esta podemos ver como sería nuestro menú de opciones._
 
+![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/menu.jpg)
 
 ### _Aquí podemos ver como sería la forma de introducción de valores._
 
-### _Esta representa como sería tras introducir datos la clasificación._
+![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/.jpg)
 
+### _Esta representa como sería tras introducir datos la clasificación._
+![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/clasificacion.jpg)
 Estos serían algunos ejemplos de como nuestro trabajo intenta aproximarse a los que es un aeropuerto.
 
 Este código ha sido creado a partir de DevC++ por alumnos de la ETSIDI.
