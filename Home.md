@@ -11,7 +11,7 @@
 
 ### _Aquí podemos ver como sería la forma de introducción de valores._
 
-![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/.jpg)
+![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/introdatos.jpg)
 
 ### _Esta representa como sería tras introducir datos la clasificación._
 ![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/clasificacion.jpg)
