@@ -5,9 +5,25 @@
  A continuación podemos ver fotos del trabajo, en las cuales podemos ver temas como el menú de opciones, la  
  introducción de los vuelos y de nombrar los ficheros de la forma que nosotros queramos.
 
+  El programa se encarga de registrar los tiempos de los aviones en el aeropuerto. Nuestro código esta preparado para 
+ ejecutarse con un total de 10 aviones, pero es capaz de funcionar con un mayor número 
+ de ellos. El número de aviones se puede cambiar en el código. 
+
+ Lo primero que hace el código es solicitar el nombre un fichero que creará el código para guardar los datos de los 
+ aviones. Posteriormente aparece en menú de opciones.
+
 ### _En esta podemos ver como sería nuestro menú de opciones._
 
 ![](https://github.com/aigora/twQ103-aeropuerto/blob/master/images/menu.jpg)
+
+Las opciones del menú se encargan de:
+
+  Registrar el tiempo de un avión en horas minutos y segundos, indicando su numero de vuelo. ( Opción 1).
+  Mostrar la lista de mejor a peor tiempo. ( Opción 2).
+  Mostrar una tabla  con los horarios de aterrizajes y despegues. ( Opción 3).
+  Indicar la media de tiempos de todos los aviones que han finalizado el despegue y/o el aterrizaje. ( Opción 5).
+  Salir del menú. ( Opción 5).
+ 
 
 ### _Aquí podemos ver como sería la forma de introducción de valores._
 
