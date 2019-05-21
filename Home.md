@@ -23,7 +23,10 @@ Las opciones del menú se encargan de:
   Mostrar una tabla  con los horarios de aterrizajes y despegues. ( Opción 3).
   Indicar la media de tiempos de todos los aviones que han finalizado el despegue y/o el aterrizaje. ( Opción 5).
   Salir del menú. ( Opción 5).
- 
+
+  Para empezar con el código debemos escoger a opción 1 ya que no hay datos guardados y debemos introducirlos nosotros.
+  Hay que tener en cuenta que como esta limitado a un total de 10 aviones, el numero de vuelo como mucho podrá ser el 
+  0010, empezando por el 0001. 
 
 ### _Aquí podemos ver como sería la forma de introducción de valores._
 
